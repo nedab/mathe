@@ -17,7 +17,7 @@ TOPICS.push(
     sections: [
       {
         id: "median", title: "Median (Zentralwert)",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="28" font-size="15" text-anchor="middle" fill="#075985" font-family="monospace">Median = mittlerer Wert (sortiert)</text><text x="110" y="56" font-size="12" text-anchor="middle" fill="#64748b">Werte 1, 3, 20 → Median?</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="28" font-size="13" text-anchor="middle" fill="#075985" font-family="monospace">Median = mittlerer Wert</text><text x="110" y="56" font-size="12" text-anchor="middle" fill="#64748b">Werte 1, 3, 20 → Median?</text></svg>',
         card: "<h3>Median</h3><p>Werte <b>sortieren</b>, dann den <b>mittleren Wert</b> nehmen (bei gerader Anzahl: Mittelwert der beiden mittleren). Der Median ist unempfindlich gegen Ausreißer.</p>",
         question: {
           q: "Werte: 1, 3, 20. Median = ?",
@@ -29,7 +29,7 @@ TOPICS.push(
       },
       {
         id: "modalwert", title: "Modalwert",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="40" font-size="16" text-anchor="middle" fill="#075985">Modalwert = häufigster Wert</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="40" font-size="13" text-anchor="middle" fill="#075985">Modalwert = häufigster Wert</text></svg>',
         card: "<h3>Modalwert (Modus)</h3><p>Der <b>Modalwert</b> ist der Wert, der am <b>häufigsten</b> vorkommt.</p>",
         question: {
           q: "Wie heißt der häufigste Wert einer Datenreihe?",
@@ -41,7 +41,7 @@ TOPICS.push(
       },
       {
         id: "spannweite", title: "Spannweite (Streuung)",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="28" font-size="16" text-anchor="middle" fill="#075985" font-family="monospace">Spannweite = größter − kleinster</text><text x="110" y="56" font-size="12" text-anchor="middle" fill="#64748b">5, 12, 9 → Spannweite?</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="28" font-size="13" text-anchor="middle" fill="#075985" font-family="monospace">Spannweite = größter − kleinster</text><text x="110" y="56" font-size="12" text-anchor="middle" fill="#64748b">5, 12, 9 → Spannweite?</text></svg>',
         card: "<h3>Spannweite</h3><p><b>Spannweite</b> = größter Wert − kleinster Wert. Sie zeigt, wie weit die Daten streuen.</p>",
         question: {
           q: "Spannweite der Werte 5, 12, 9 = ?",
@@ -77,7 +77,7 @@ TOPICS.push(
     sections: [
       {
         id: "einstufig", title: "Einstufiges Zufallsexperiment",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="16" text-anchor="middle" fill="#075985" font-family="monospace">Münze 1×: P(Kopf) = 1/2</text><text x="110" y="58" font-size="11" text-anchor="middle" fill="#64748b">gleich wahrscheinlich: Kopf oder Zahl</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="16" text-anchor="middle" fill="#075985" font-family="monospace">Münze 1×: P(Kopf) = 1/2</text><text x="110" y="58" font-size="10" text-anchor="middle" fill="#64748b">Kopf oder Zahl – gleich wahrscheinlich</text></svg>',
         card: "<h3>Einfaches Experiment</h3><p>Münze: 2 gleich wahrscheinliche Ergebnisse → P(Kopf) = 1/2, P(Zahl) = 1/2.</p>",
         question: {
           q: "Münze wird 1× geworfen. P(Kopf) = ?",
@@ -101,7 +101,7 @@ TOPICS.push(
       },
       {
         id: "mindestens-eine", title: "„Mindestens einmal“-Aufgaben",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="28" font-size="15" text-anchor="middle" fill="#075985" font-family="monospace">P(mind. eine 6) = 1 − P(keine 6)</text><text x="110" y="56" font-size="11" text-anchor="middle" fill="#64748b">2 Würfe: 1 − (5/6 · 5/6) = ?</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="28" font-size="12" text-anchor="middle" fill="#075985" font-family="monospace">P(mind. eine 6) = 1 − P(keine 6)</text><text x="110" y="56" font-size="11" text-anchor="middle" fill="#64748b">2 Würfe: 1 − (5/6 · 5/6) = ?</text></svg>',
         card: "<h3>Gegenereignis-Trick</h3><p><b>P(mindestens einmal A)</b> = 1 − P(niemals A). Bei 2 Würfen: P(keine 6) = 5/6 · 5/6 = 25/36.</p>",
         question: {
           q: "Zwei Würfelwürfe. P(mindestens eine 6) = ?",
@@ -113,7 +113,7 @@ TOPICS.push(
       },
       {
         id: "baum-lesen", title: "Baumdiagramm lesen",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="28" font-size="15" text-anchor="middle" fill="#075985">am Knoten: Wahrscheinlichkeit des Schritts</text><text x="110" y="56" font-size="11" text-anchor="middle" fill="#64748b">an den Zweigen stehen die Wahrscheinlichkeiten</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="28" font-size="10" text-anchor="middle" fill="#075985">am Zweig: Wahrscheinlichkeit des Schritts</text><text x="110" y="56" font-size="10" text-anchor="middle" fill="#64748b">Zweige am Knoten: Summe = 1</text></svg>',
         card: "<h3>Aufbau</h3><p>Jeder <b>Knoten</b> ist ein Zwischenergebnis, an jedem <b>Zweig</b> steht die Wahrscheinlichkeit des nächsten Schritts. Die Zweige an einem Knoten ergeben zusammen 1.</p>",
         question: {
           q: "In einem Baumdiagramm steht an jedem Zweig …",
@@ -137,7 +137,7 @@ TOPICS.push(
     sections: [
       {
         id: "jahreszins", title: "Jahreszinsen",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="28" font-size="16" text-anchor="middle" fill="#075985" font-family="monospace">Z = K · p ÷ 100</text><text x="110" y="56" font-size="12" text-anchor="middle" fill="#64748b">K = 200 €, p = 5 % → Z nach 1 Jahr?</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="28" font-size="16" text-anchor="middle" fill="#075985" font-family="monospace">Z = K · p ÷ 100</text><text x="110" y="56" font-size="11" text-anchor="middle" fill="#64748b">K=200 €, p=5 % → Z nach 1 Jahr?</text></svg>',
         card: "<h3>Zinsen für 1 Jahr</h3><p><b>Z = K · p ÷ 100</b> (K = Kapital, p = Zinssatz in %). Für t Jahre: Z = K · p · t ÷ 100.</p>",
         question: {
           q: "Kapital 200 €, Zinssatz 5 % pro Jahr. Zinsen nach 1 Jahr?",
@@ -149,7 +149,7 @@ TOPICS.push(
       },
       {
         id: "zinseszins", title: "Zinseszins (mehrere Jahre)",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="28" font-size="15" text-anchor="middle" fill="#075985" font-family="monospace">K neu = K alt · (1 + p/100)</text><text x="110" y="56" font-size="12" text-anchor="middle" fill="#64748b">200 € bei 5 %, 2 Jahre → mit TR</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="28" font-size="12" text-anchor="middle" fill="#075985" font-family="monospace">K neu = K alt · (1 + p/100)</text><text x="110" y="56" font-size="12" text-anchor="middle" fill="#64748b">200 € bei 5 %, 2 Jahre → mit TR</text></svg>',
         card: "<h3>Zinseszins = Zinsen auf Zinsen</h3><p>Jedes Jahr wächst das Kapital um p %: <b>K_neu = K_alt · (1 + p/100)</b>.</p>",
         question: {
           q: "200 € bei 5 % Zinseszins – neues Kapital nach 2 Jahren (mit TR)?",
@@ -173,7 +173,7 @@ TOPICS.push(
       },
       {
         id: "kapital-gesucht", title: "Kapital gesucht",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="28" font-size="16" text-anchor="middle" fill="#075985" font-family="monospace">Z = K · p ÷ 100 → K = Z · 100 ÷ p</text><text x="110" y="56" font-size="12" text-anchor="middle" fill="#64748b">30 € Zinsen bei 5 % → K?</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="28" font-size="11" text-anchor="middle" fill="#075985" font-family="monospace">Z = K·p÷100 → K = Z·100÷p</text><text x="110" y="56" font-size="12" text-anchor="middle" fill="#64748b">30 € Zinsen bei 5 % → K?</text></svg>',
         card: "<h3>Formel nach K umstellen</h3><p>K = Z · 100 ÷ p.</p>",
         question: {
           q: "Zinsen 30 € bei 5 % Zinssatz. Wie groß war das Kapital?",
@@ -257,7 +257,7 @@ TOPICS.push(
     sections: [
       {
         id: "linear", title: "Lineare Funktion y = mx + b",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="28" font-size="16" text-anchor="middle" fill="#075985" font-family="monospace">y = 2x + 1</text><text x="110" y="56" font-size="12" text-anchor="middle" fill="#64748b">m = Steigung, b = y-Achsenabschnitt · y bei x=3?</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="28" font-size="16" text-anchor="middle" fill="#075985" font-family="monospace">y = 2x + 1</text><text x="110" y="56" font-size="10" text-anchor="middle" fill="#64748b">m = Steigung, b = y-Achse · y bei x=3?</text></svg>',
         card: "<h3>Gerade</h3><p><b>y = mx + b</b>: m = Steigung (wie steil), b = Schnittpunkt mit der y-Achse. Einsetzen und rechnen.</p>",
         question: {
           q: "y = 2x + 1. Wie groß ist y bei x = 3?",
@@ -293,7 +293,7 @@ TOPICS.push(
       },
       {
         id: "wachstum", title: "Exponentielles Wachstum (mit TR)",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="28" font-size="15" text-anchor="middle" fill="#075985" font-family="monospace">Wachstum: K = K₀ · (1 + p/100)^t</text><text x="110" y="56" font-size="12" text-anchor="middle" fill="#64748b">100 bei 10 % Wachstum, t = 2 → ?</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="28" font-size="12" text-anchor="middle" fill="#075985" font-family="monospace">Wachstum: K = K₀ · (1+p/100)^t</text><text x="110" y="56" font-size="12" text-anchor="middle" fill="#64748b">100 bei 10 % Wachstum, t = 2 → ?</text></svg>',
         card: "<h3>Wachstumsfaktor</h3><p><b>K = K₀ · q^t</b> mit q = 1 + p/100. Zerfall: q < 1 (z. B. Halbwertszeit). Mit dem TR berechnen.</p>",
         question: {
           q: "Anfangswert 100, Wachstum 10 % pro Jahr. Wert nach 2 Jahren (mit TR)?",
@@ -341,7 +341,7 @@ TOPICS.push(
       },
       {
         id: "einsetzen", title: "Einsetzungsverfahren",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="28" font-size="15" text-anchor="middle" fill="#075985" font-family="monospace">y = x + 1   und   x + y = 7</text><text x="110" y="56" font-size="12" text-anchor="middle" fill="#64748b">einsetzen: x + (x+1) = 7</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="28" font-size="12" text-anchor="middle" fill="#075985" font-family="monospace">y = x + 1  und  x + y = 7</text><text x="110" y="56" font-size="12" text-anchor="middle" fill="#64748b">einsetzen: x + (x+1) = 7</text></svg>',
         card: "<h3>Eine Gleichung in die andere einsetzen</h3><p>Aus der ersten Gleichung y = x + 1 in die zweite einsetzen → Gleichung mit einer Variablen.</p>",
         question: {
           q: "y = x + 1 und x + y = 7. y = ?",
@@ -377,7 +377,7 @@ TOPICS.push(
     sections: [
       {
         id: "kreis-umfang", title: "Kreis: Umfang",
-        svg: '<svg viewBox="0 0 220 70"><circle cx="70" cy="35" r="24" fill="#eff6ff" stroke="#3b82f6" stroke-width="3"/><text x="70" y="40" font-size="11" text-anchor="middle" fill="#1e40af">r</text><text x="150" y="30" font-size="15" text-anchor="middle" fill="#075985" font-family="monospace">U = 2 · π · r</text><text x="150" y="52" font-size="11" text-anchor="middle" fill="#64748b">r = 5 cm → U ≈ ? (π ≈ 3,14)</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><circle cx="45" cy="35" r="20" fill="#eff6ff" stroke="#3b82f6" stroke-width="3"/><text x="45" y="40" font-size="11" text-anchor="middle" fill="#1e40af">r</text><text x="80" y="30" font-size="13" fill="#075985" font-family="monospace">U = 2 · π · r</text><text x="80" y="52" font-size="10" fill="#64748b">r=5 cm → U ≈ ? (π≈3,14)</text></svg>',
         card: "<h3>Kreisumfang</h3><p><b>U = 2·π·r</b> = π·d. In der Prüfung meist π ≈ 3,14 vorgegeben – mit TR rechnen.</p>",
         question: {
           q: "Kreis mit Radius r = 5 cm (π ≈ 3,14). Umfang U ≈ ?",
@@ -389,7 +389,7 @@ TOPICS.push(
       },
       {
         id: "kreisflaeche", title: "Kreis: Fläche",
-        svg: '<svg viewBox="0 0 220 70"><circle cx="70" cy="35" r="24" fill="#eff6ff" stroke="#3b82f6" stroke-width="3"/><text x="150" y="30" font-size="15" text-anchor="middle" fill="#075985" font-family="monospace">A = π · r²</text><text x="150" y="52" font-size="11" text-anchor="middle" fill="#64748b">r = 4 cm → A ≈ ? (π ≈ 3,14)</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><circle cx="45" cy="35" r="20" fill="#eff6ff" stroke="#3b82f6" stroke-width="3"/><text x="80" y="30" font-size="13" fill="#075985" font-family="monospace">A = π · r²</text><text x="80" y="52" font-size="10" fill="#64748b">r=4 cm → A ≈ ? (π≈3,14)</text></svg>',
         card: "<h3>Kreisfläche</h3><p><b>A = π·r²</b>. Achtung: r quadrieren!</p>",
         question: {
           q: "Kreis mit Radius r = 4 cm (π ≈ 3,14). Fläche A ≈ ?",
@@ -437,7 +437,7 @@ TOPICS.push(
     sections: [
       {
         id: "zylinder", title: "Zylinder: Volumen",
-        svg: '<svg viewBox="0 0 220 80"><g fill="#e0f2fe" stroke="#0284c7" stroke-width="2"><ellipse cx="70" cy="25" rx="26" ry="9"/><path d="M44 25v35c0 5 12 9 26 9s26-4 26-9V25" fill="#e0f2fe"/><ellipse cx="70" cy="60" rx="26" ry="9"/></g><text x="150" y="30" font-size="15" text-anchor="middle" fill="#075985" font-family="monospace">V = π · r² · h</text><text x="150" y="52" font-size="11" text-anchor="middle" fill="#64748b">r=3, h=5 → V ≈ ? (π≈3,14)</text></svg>',
+        svg: '<svg viewBox="0 0 220 80"><g fill="#e0f2fe" stroke="#0284c7" stroke-width="2"><ellipse cx="70" cy="25" rx="26" ry="9"/><path d="M44 25v35c0 5 12 9 26 9s26-4 26-9V25" fill="#e0f2fe"/><ellipse cx="70" cy="60" rx="26" ry="9"/></g><text x="112" y="30" font-size="13" fill="#075985" font-family="monospace">V = π·r²·h</text><text x="112" y="52" font-size="10" fill="#64748b">r=3, h=5, π≈3,14</text></svg>',
         card: "<h3>Zylinder</h3><p>Grundfläche Kreis: G = π·r². <b>Volumen V = G·h = π·r²·h</b>. Mantel M = 2πr·h, Oberfläche O = 2G + M.</p>",
         question: {
           q: "Zylinder mit r = 3 cm, h = 5 cm (π ≈ 3,14). Volumen V ≈ ?",
@@ -461,7 +461,7 @@ TOPICS.push(
       },
       {
         id: "kegel", title: "Kegel: Volumen",
-        svg: '<svg viewBox="0 0 220 80"><path d="M70 18L44 62a26 9 0 0 0 52 0z" fill="#fce7f3" stroke="#db2777" stroke-width="3"/><text x="150" y="30" font-size="15" text-anchor="middle" fill="#075985" font-family="monospace">V = π·r²·h ÷ 3</text><text x="150" y="52" font-size="11" text-anchor="middle" fill="#64748b">r=2, h=6 → V ≈ ? (π≈3,14)</text></svg>',
+        svg: '<svg viewBox="0 0 220 80"><path d="M70 18L44 62a26 9 0 0 0 52 0z" fill="#fce7f3" stroke="#db2777" stroke-width="3"/><text x="112" y="30" font-size="12" fill="#075985" font-family="monospace">V = π·r²·h ÷ 3</text><text x="112" y="52" font-size="10" fill="#64748b">r=2, h=6, π≈3,14</text></svg>',
         card: "<h3>Kegel</h3><p>Wie Pyramide mit Kreis-Grundfläche: <b>V = π·r²·h ÷ 3</b>, Mantel M = π·r·s (s = Seitenlänge).</p>",
         question: {
           q: "Kegel mit r = 2 cm, h = 6 cm (π ≈ 3,14). V ≈ ?",
@@ -473,7 +473,7 @@ TOPICS.push(
       },
       {
         id: "kugel", title: "Kugel: Oberfläche & Volumen",
-        svg: '<svg viewBox="0 0 220 80"><circle cx="70" cy="40" r="26" fill="#eff6ff" stroke="#3b82f6" stroke-width="3"/><ellipse cx="70" cy="40" rx="26" ry="9" fill="none" stroke="#3b82f6" stroke-width="2" stroke-dasharray="3 3"/><text x="150" y="30" font-size="14" text-anchor="middle" fill="#075985" font-family="monospace">O = 4πr² · V = 4/3·πr³</text><text x="150" y="52" font-size="11" text-anchor="middle" fill="#64748b">r = 3 → O ≈ ? (π≈3,14)</text></svg>',
+        svg: '<svg viewBox="0 0 220 80"><circle cx="70" cy="40" r="26" fill="#eff6ff" stroke="#3b82f6" stroke-width="3"/><ellipse cx="70" cy="40" rx="26" ry="9" fill="none" stroke="#3b82f6" stroke-width="2" stroke-dasharray="3 3"/><text x="108" y="28" font-size="11" fill="#075985" font-family="monospace">O = 4·π·r²</text><text x="108" y="46" font-size="11" fill="#075985" font-family="monospace">V = 4/3·π·r³</text><text x="108" y="63" font-size="10" fill="#64748b">r=3 → O≈? (π≈3,14)</text></svg>',
         card: "<h3>Kugelformeln</h3><p><b>O = 4·π·r²</b> und <b>V = 4/3 · π · r³</b>.</p>",
         question: {
           q: "Kugel mit Radius r = 3 cm (π ≈ 3,14). Oberfläche O ≈ ?",

@@ -6,7 +6,7 @@
  * ========================================================================== */
 "use strict";
 
-const APP_VERSION = "1.0.0";
+const APP_VERSION = "1.0.1";
 const STORAGE_KEY = "mathe_abschluss_v1";
 const PART_ORDER = ["teil1", "teil2"];
 const PART_LABELS = {
@@ -67,6 +67,10 @@ function esc(s) {
   return String(s).replace(/[&<>"']/g, function (c) {
     return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
   });
+}
+/* Erlaubt nur harmlose Format-Tags (<b>, <i>, <em>, <strong>, <br>) – alles andere bleibt escaped (XSS-sicher) */
+function richText(s) {
+  return esc(s).replace(/&lt;(\/?)(b|i|em|strong|br)\s*\/?&gt;/gi, "<$1$2>");
 }
 function starsHtml(n) {
   let h = "";
@@ -272,7 +276,7 @@ function renderSection(app, topic, secIndex) {
   /* Frage */
   const q = sec.question;
   html += '<div class="card qblock">' +
-    '<p class="qtext">❓ ' + esc(q.q) + '</p>' +
+    '<p class="qtext">❓ ' + richText(q.q) + '</p>' +
     '<div id="opts">';
   q.options.forEach(function (opt, i) {
     html += '<button type="button" class="opt" data-i="' + i + '">' + esc(opt) + '</button>';
@@ -310,7 +314,7 @@ function renderSection(app, topic, secIndex) {
 
   function showHints() {
     let h = "";
-    for (let i = 0; i < hintLevel; i++) h += '<div class="hint">💡 <b>Stufe ' + (i + 1) + ':</b> ' + esc(q.hints[i]) + '</div>';
+    for (let i = 0; i < hintLevel; i++) h += '<div class="hint">💡 <b>Stufe ' + (i + 1) + ':</b> ' + richText(q.hints[i]) + '</div>';
     hintsBox.innerHTML = h;
     hintBtn.textContent = hintLevel >= 3 ? "💡 Alle 3 Hilfen angezeigt" : "💡 Hilfe (Stufe " + (hintLevel + 1) + " von 3)";
     hintBtn.disabled = hintLevel >= 3;
@@ -342,7 +346,7 @@ function renderSection(app, topic, secIndex) {
         rec.failed = false;
         tp.sections[sec.id] = rec;
         saveProgress(p);
-        fb.textContent = "🎉 Richtig! " + q.why;
+        fb.innerHTML = "🎉 Richtig! " + richText(q.why);
         fb.className = "feedback fb-good";
         nextBtn.classList.remove("hidden");
         nextBtn.textContent = secIndex + 1 < topic.sections.length ? "Weiter ➜" : "Zum Ergebnis 🏁";
@@ -366,7 +370,7 @@ function renderSection(app, topic, secIndex) {
           recF.done = true;
           recF.failed = true;
           saveProgress(p);
-          fb.textContent = "🙈 Noch nicht ganz! Richtig wäre: „" + q.options[q.c] + "“. " + q.why + " → als ‚noch üben‘ markiert.";
+          fb.innerHTML = "🙈 Noch nicht ganz! Richtig wäre: „" + richText(q.options[q.c]) + "“. " + richText(q.why) + " → als ‚noch üben‘ markiert.";
           fb.className = "feedback fb-bad";
           nextBtn.classList.remove("hidden");
           nextBtn.textContent = secIndex + 1 < topic.sections.length ? "Weiter ➜" : "Zum Ergebnis 🏁";

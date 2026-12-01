@@ -335,3 +335,7 @@ button.dot:active { transform: scale(.9); }
   font-size: .95rem; font-weight: 600; line-height: 1.45;
 }
 .disclaimer-line { flex-basis: 100%; font-size: .8rem; }
+
+/* ---------- SVG: nichts abschneiden (Text nicht verschluckt) ---------- */
+.card .illu svg, .ticon svg { overflow: visible; }
+.card .illu { margin-bottom: 16px; }

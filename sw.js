@@ -1,6 +1,6 @@
 /* sw.js – minimaler Service Worker: nach dem ersten Laden läuft die App offline. */
 "use strict";
-const CACHE = "mathe-abschluss-v1.0.0";
+const CACHE = "mathe-abschluss-v1.0.1";
 const FILES = ["./", "index.html", "styles.css", "app.js", "topics.js", "topics2.js", "media.js"];
 
 self.addEventListener("install", function (e) {

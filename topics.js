@@ -16,7 +16,7 @@ const TOPICS = [
     sections: [
       {
         id: "schrift-add", title: "Schriftlich addieren & subtrahieren",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="20" text-anchor="middle" fill="#075985" font-family="monospace">324 + 567</text><path d="M40 44h140" stroke="#94a3b8" stroke-width="2"/><text x="110" y="62" font-size="11" text-anchor="middle" fill="#64748b">stellenweise von rechts, Übertrag beachten</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="20" text-anchor="middle" fill="#075985" font-family="monospace">324 + 567</text><path d="M40 44h140" stroke="#94a3b8" stroke-width="2"/><text x="110" y="62" font-size="11" text-anchor="middle" fill="#64748b">von rechts, Übertrag beachten</text></svg>',
         card: "<h3>Stelle untereinander, rechne stellenweise</h3><p>Schreibe die Zahlen <b>stellenweise untereinander</b> und rechne von <b>rechts nach links</b>. Bei 10 oder mehr wird der <b>Übertrag</b> in die nächste Stelle mitgenommen.</p>",
         question: {
           q: "Rechne schriftlich: 324 + 567 = ?",
@@ -28,7 +28,7 @@ const TOPICS = [
       },
       {
         id: "schrift-mul", title: "Schriftlich multiplizieren",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="20" text-anchor="middle" fill="#075985" font-family="monospace">47 × 8</text><path d="M40 44h140" stroke="#94a3b8" stroke-width="2"/><text x="110" y="62" font-size="11" text-anchor="middle" fill="#64748b">erst Einer, dann Zehner – Übertrag nicht vergessen</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="20" text-anchor="middle" fill="#075985" font-family="monospace">47 × 8</text><path d="M40 44h140" stroke="#94a3b8" stroke-width="2"/><text x="110" y="62" font-size="11" text-anchor="middle" fill="#64748b">Einer, dann Zehner + Übertrag</text></svg>',
         card: "<h3>Zahl × einstellige Zahl</h3><p>Multipliziere zuerst die <b>Einer</b>, dann die <b>Zehner</b> – und addiere den <b>Übertrag</b> jeweils dazu.</p>",
         question: {
           q: "Rechne schriftlich: 47 × 8 = ?",
@@ -52,7 +52,7 @@ const TOPICS = [
       },
       {
         id: "schaetzen", title: "Überschlagen & Plausibilität prüfen",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="20" text-anchor="middle" fill="#075985" font-family="monospace">489 + 512 ≈ ?</text><text x="110" y="62" font-size="11" text-anchor="middle" fill="#64748b">runde auf volle Hunderter/Zehner und rechne damit</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="20" text-anchor="middle" fill="#075985" font-family="monospace">489 + 512 ≈ ?</text><text x="110" y="62" font-size="11" text-anchor="middle" fill="#64748b">auf volle Hunderter runden</text></svg>',
         card: "<h3>Überschlagen = schnelles Nähern</h3><p>Runde die Zahlen geschickt (z. B. auf volle Hunderter) und rechne damit. Danach prüfst du: Ist das genaue Ergebnis <b>plausibel</b> (in der Nähe der Schätzung)?</p>",
         question: {
           q: "Überschlage: 489 + 512 ≈ ?",
@@ -75,7 +75,7 @@ const TOPICS = [
     sections: [
       {
         id: "kuerzen", title: "Kürzen & erweitern",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="32" font-size="20" text-anchor="middle" fill="#075985" font-family="monospace">12/18 = ?/?</text><text x="110" y="60" font-size="11" text-anchor="middle" fill="#64748b">Zähler und Nenner durch dieselbe Zahl teilen</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="32" font-size="20" text-anchor="middle" fill="#075985" font-family="monospace">12/18 = ?/?</text><text x="110" y="60" font-size="11" text-anchor="middle" fill="#64748b">durch gleiche Zahl teilen</text></svg>',
         card: "<h3>Vollständig kürzen</h3><p>Teile <b>Zähler und Nenner durch denselben Teiler</b> – am besten durch den <b>größten gemeinsamen Teiler (ggT)</b>. Erweitern geht umgekehrt (malnehmen).</p>",
         question: {
           q: "Kürze 12/18 vollständig. Ergebnis?",
@@ -87,7 +87,7 @@ const TOPICS = [
       },
       {
         id: "addieren", title: "Brüche addieren & subtrahieren",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="32" font-size="20" text-anchor="middle" fill="#075985" font-family="monospace">1/2 + 1/4</text><text x="110" y="60" font-size="11" text-anchor="middle" fill="#64748b">erst gleichnamig machen (Hauptnenner), dann rechnen</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="32" font-size="20" text-anchor="middle" fill="#075985" font-family="monospace">1/2 + 1/4</text><text x="110" y="60" font-size="11" text-anchor="middle" fill="#64748b">erst gleichnamig machen</text></svg>',
         card: "<h3>Gleichnamig machen!</h3><p>Brüche addiert man nur, wenn sie den <b>gleichen Nenner</b> haben. Erweitere vorher auf den <b>Hauptnenner</b> (kgV).</p>",
         question: {
           q: "1/2 + 1/4 = ?",
@@ -99,7 +99,7 @@ const TOPICS = [
       },
       {
         id: "multiplizieren", title: "Brüche multiplizieren",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="32" font-size="20" text-anchor="middle" fill="#075985" font-family="monospace">2/3 × 3/4</text><text x="110" y="60" font-size="11" text-anchor="middle" fill="#64748b">Zähler × Zähler, Nenner × Nenner – dann kürzen</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="32" font-size="20" text-anchor="middle" fill="#075985" font-family="monospace">2/3 × 3/4</text><text x="110" y="60" font-size="11" text-anchor="middle" fill="#64748b">Zähler×Zähler, Nenner×Nenner</text></svg>',
         card: "<h3>Malnehmen ist einfach</h3><p><b>Zähler × Zähler</b> und <b>Nenner × Nenner</b> rechnen – danach kürzen.</p>",
         question: {
           q: "2/3 × 3/4 = ?",
@@ -134,7 +134,7 @@ const TOPICS = [
     sections: [
       {
         id: "laengen", title: "Längen umrechnen",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="32" font-size="18" text-anchor="middle" fill="#075985" font-family="monospace">1 km = 1000 m · 1 m = 100 cm · 1 cm = 10 mm</text><text x="110" y="60" font-size="11" text-anchor="middle" fill="#64748b">2,5 km = ? m</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="24" font-size="13" text-anchor="middle" fill="#075985" font-family="monospace">1 km = 1000 m · 1 m = 100 cm</text><text x="110" y="42" font-size="13" text-anchor="middle" fill="#075985" font-family="monospace">1 cm = 10 mm · 1 dm = 10 cm</text><text x="110" y="60" font-size="11" text-anchor="middle" fill="#64748b">2,5 km = ? m</text></svg>',
         card: "<h3>Merke die Kette</h3><p><b>1 km = 1000 m</b>, <b>1 m = 100 cm</b>, <b>1 cm = 10 mm</b>, <b>1 mm = 10? nein: 1 cm = 10 mm</b>. Größere Einheit → malnehmen, kleinere → teilen.</p>",
         question: {
           q: "2,5 km = ? m",
@@ -146,7 +146,7 @@ const TOPICS = [
       },
       {
         id: "masse", title: "Masse (Gewicht) umrechnen",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="32" font-size="18" text-anchor="middle" fill="#075985" font-family="monospace">1 kg = 1000 g · 1 g = 1000 mg</text><text x="110" y="60" font-size="11" text-anchor="middle" fill="#64748b">1500 g = ? kg</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="32" font-size="14" text-anchor="middle" fill="#075985" font-family="monospace">1 kg = 1000 g · 1 g = 1000 mg</text><text x="110" y="60" font-size="11" text-anchor="middle" fill="#64748b">1500 g = ? kg</text></svg>',
         card: "<h3>Kilogramm und Gramm</h3><p><b>1 kg = 1000 g</b>. Um von g in kg zu rechnen, teilst du durch 1000 (Komma 3 Stellen nach links).</p>",
         question: {
           q: "1500 g = ? kg",
@@ -158,7 +158,7 @@ const TOPICS = [
       },
       {
         id: "zeit", title: "Zeit umrechnen",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="32" font-size="18" text-anchor="middle" fill="#075985" font-family="monospace">1 h = 60 min · 1 min = 60 s</text><text x="110" y="60" font-size="11" text-anchor="middle" fill="#64748b">3 h = ? min</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="32" font-size="14" text-anchor="middle" fill="#075985" font-family="monospace">1 h = 60 min · 1 min = 60 s</text><text x="110" y="60" font-size="11" text-anchor="middle" fill="#64748b">3 h = ? min</text></svg>',
         card: "<h3>Stunden und Minuten</h3><p><b>1 h = 60 min</b>, <b>1 min = 60 s</b>. Stunden in Minuten: mal 60.</p>",
         question: {
           q: "3 h = ? min",
@@ -217,7 +217,7 @@ const TOPICS = [
       },
       {
         id: "haeufigkeit", title: "Absolute & relative Häufigkeit",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="16" text-anchor="middle" fill="#075985" font-family="monospace">relativ = absolut ÷ gesamt</text><text x="110" y="58" font-size="11" text-anchor="middle" fill="#64748b">20 Befragte, 5 wählen Kunst → ? %</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="13" text-anchor="middle" fill="#075985" font-family="monospace">relativ = absolut ÷ gesamt</text><text x="110" y="58" font-size="11" text-anchor="middle" fill="#64748b">20 Befragte, 5 wählen Kunst → ? %</text></svg>',
         card: "<h3>Relative Häufigkeit = Anteil</h3><p><b>Relative Häufigkeit</b> = absolute Häufigkeit ÷ Gesamtzahl – oft als <b>Prozent</b> angegeben.</p>",
         question: {
           q: "20 Befragte, 5 wählen Kunst. Relative Häufigkeit in Prozent?",
@@ -229,7 +229,7 @@ const TOPICS = [
       },
       {
         id: "mittelwert", title: "Mittelwert (Durchschnitt)",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="16" text-anchor="middle" fill="#075985" font-family="monospace">Mittelwert = Summe ÷ Anzahl</text><text x="110" y="58" font-size="11" text-anchor="middle" fill="#64748b">Werte 2, 4, 9 → Mittelwert?</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="13" text-anchor="middle" fill="#075985" font-family="monospace">Mittelwert = Summe ÷ Anzahl</text><text x="110" y="58" font-size="11" text-anchor="middle" fill="#64748b">Werte 2, 4, 9 → Mittelwert?</text></svg>',
         card: "<h3>Durchschnitt berechnen</h3><p><b>Mittelwert</b> = Summe aller Werte ÷ Anzahl der Werte.</p>",
         question: {
           q: "Mittelwert der Werte 2, 4, 9 = ?",
@@ -288,7 +288,7 @@ const TOPICS = [
       },
       {
         id: "formel-umstellen", title: "Formeln umstellen",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="18" text-anchor="middle" fill="#075985" font-family="monospace">v = s / t</text><text x="110" y="58" font-size="12" text-anchor="middle" fill="#64748b">nach s umstellen: beide Seiten × t</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="18" text-anchor="middle" fill="#075985" font-family="monospace">v = s / t</text><text x="110" y="58" font-size="10" text-anchor="middle" fill="#64748b">nach s umstellen: beide Seiten × t</text></svg>',
         card: "<h3>Umstellen = gleiche Umformung auf beiden Seiten</h3><p>Steht die gesuchte Größe <b>geteilt</b>, multiplizierst du beide Seiten mit dem Nenner – und umgekehrt.</p>",
         question: {
           q: "v = s / t nach s umgestellt ergibt: s = ?",
@@ -311,7 +311,7 @@ const TOPICS = [
     sections: [
       {
         id: "proportional", title: "Proportionale Zuordnung (Dreisatz)",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="16" text-anchor="middle" fill="#075985" font-family="monospace">3 Äpfel → 2,40 €</text><text x="110" y="58" font-size="12" text-anchor="middle" fill="#64748b">6 Äpfel → ? (doppelte Menge = doppelter Preis)</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="16" text-anchor="middle" fill="#075985" font-family="monospace">3 Äpfel → 2,40 €</text><text x="110" y="58" font-size="12" text-anchor="middle" fill="#64748b">6 Äpfel → ? Preis</text></svg>',
         card: "<h3>Proportional: doppelt so viel → doppelt so viel Preis</h3><p>Beim <b>direkten Dreisatz</b>: erst ÷ alte Menge, dann × neue Menge (oder direkt das Verhältnis).</p>",
         question: {
           q: "3 Äpfel kosten 2,40 €. Wie viel kosten 6 Äpfel?",
@@ -323,7 +323,7 @@ const TOPICS = [
       },
       {
         id: "antiproportional", title: "Antiproportionale Zuordnung",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="16" text-anchor="middle" fill="#075985" font-family="monospace">4 Arbeiter → 6 Tage</text><text x="110" y="58" font-size="12" text-anchor="middle" fill="#64748b">6 Arbeiter → ? (mehr Leute = weniger Tage)</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="16" text-anchor="middle" fill="#075985" font-family="monospace">4 Arbeiter → 6 Tage</text><text x="110" y="58" font-size="12" text-anchor="middle" fill="#64748b">6 Arbeiter → ? Tage</text></svg>',
         card: "<h3>Antiproportional: mehr → weniger</h3><p>Beim <b>umgekehrten Dreisatz</b> rechnest du: Produkt aus beiden Größen bleibt gleich (4·6 = 24).</p>",
         question: {
           q: "4 Arbeiter brauchen 6 Tage. Wie lange brauchen 6 Arbeiter?",
@@ -335,7 +335,7 @@ const TOPICS = [
       },
       {
         id: "prozentwert", title: "Prozentwert berechnen",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="16" text-anchor="middle" fill="#075985" font-family="monospace">Prozentwert = Grundwert · p/100</text><text x="110" y="58" font-size="12" text-anchor="middle" fill="#64748b">10 % von 80 = ?</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="14" text-anchor="middle" fill="#075985" font-family="monospace">Prozentwert = G · p/100</text><text x="110" y="58" font-size="12" text-anchor="middle" fill="#64748b">10 % von 80 = ?</text></svg>',
         card: "<h3>Prozentwert = Anteil vom Ganzen</h3><p><b>10 %</b> = 1/10. Also: 10 % von 80 = 80 ÷ 10.</p>",
         question: {
           q: "10 % von 80 = ?",
@@ -347,7 +347,7 @@ const TOPICS = [
       },
       {
         id: "rabatt", title: "Rabatt & Preisänderung",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="16" text-anchor="middle" fill="#075985" font-family="monospace">neuer Preis = alt − Rabatt</text><text x="110" y="58" font-size="12" text-anchor="middle" fill="#64748b">80 € − 20 % = ?</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="14" text-anchor="middle" fill="#075985" font-family="monospace">neuer Preis = alt − Rabatt</text><text x="110" y="58" font-size="12" text-anchor="middle" fill="#64748b">80 € − 20 % = ?</text></svg>',
         card: "<h3>Erst Rabatt berechnen, dann abziehen</h3><p>20 % Rabatt heißt: 20 % vom Preis sparen, 80 % zahlen.</p>",
         question: {
           q: "Jacke kostet 80 €, 20 % Rabatt. Neuer Preis?",
@@ -382,7 +382,7 @@ const TOPICS = [
       },
       {
         id: "spitz-stumpf", title: "Spitz oder stumpf?",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="16" text-anchor="middle" fill="#075985">Vergleiche mit 90°!</text><text x="110" y="58" font-size="12" text-anchor="middle" fill="#64748b">größer als 90° → stumpf · kleiner als 90° → spitz</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="16" text-anchor="middle" fill="#075985">Vergleiche mit 90°!</text><text x="110" y="58" font-size="12" text-anchor="middle" fill="#64748b">größer 90° = stumpf · kleiner = spitz</text></svg>',
         card: "<h3>Vergleich mit dem rechten Winkel</h3><p>Schätze oder miss: <b>&lt; 90°</b> = spitz, <b>&gt; 90°</b> = stumpf.</p>",
         question: {
           q: "Ein stumpfer Winkel ist …",
@@ -429,7 +429,7 @@ const TOPICS = [
     sections: [
       {
         id: "dreieck-eigenschaften", title: "Dreieck-Arten & Winkel",
-        svg: '<svg viewBox="0 0 220 80"><path d="M110 12L50 68h120z" fill="#fff7ed" stroke="#f59e0b" stroke-width="3"/><text x="110" y="60" font-size="12" text-anchor="middle" fill="#b45309">gleichseitig: alle Seiten gleich, alle Winkel 60°</text></svg>',
+        svg: '<svg viewBox="0 0 220 80"><path d="M110 12L50 68h120z" fill="#fff7ed" stroke="#f59e0b" stroke-width="3"/><text x="110" y="60" font-size="12" text-anchor="middle" fill="#b45309">alle Seiten gleich · Winkel je 60°</text></svg>',
         card: "<h3>Wichtige Dreiecke</h3><p><b>Gleichseitig:</b> alle Seiten gleich, alle Winkel <b>60°</b>. <b>Rechtwinklig:</b> ein Winkel 90°. <b>Gleichschenklig:</b> zwei Seiten gleich.</p>",
         question: {
           q: "Wie groß ist jeder Innenwinkel in einem gleichseitigen Dreieck?",
@@ -512,7 +512,7 @@ const TOPICS = [
       },
       {
         id: "wuerfel-quader", title: "Würfel & Quader: Volumen & Oberfläche",
-        svg: '<svg viewBox="0 0 220 80"><g fill="#e0f2fe" stroke="#0284c7" stroke-width="2"><path d="M70 25h60v40H70z"/><path d="M70 25l18-12h60l-18 12"/><path d="M130 25l18-12v40l-18 12"/></g><text x="110" y="52" font-size="11" text-anchor="middle" fill="#075985">V = a·b·c</text><text x="110" y="78" font-size="11" text-anchor="middle" fill="#17324d">Würfel: V = a³, O = 6·a² · Quader: O = 2(ab+ac+bc)</text></svg>',
+        svg: '<svg viewBox="0 0 220 80"><g fill="#e0f2fe" stroke="#0284c7" stroke-width="2"><path d="M70 25h60v40H70z"/><path d="M70 25l18-12h60l-18 12"/><path d="M130 25l18-12v40l-18 12"/></g><text x="110" y="52" font-size="11" text-anchor="middle" fill="#075985">V = a·b·c</text><text x="110" y="68" font-size="10" text-anchor="middle" fill="#17324d">Würfel: V = a³, O = 6·a²</text><text x="110" y="79" font-size="10" text-anchor="middle" fill="#17324d">Quader: V = a·b·c, O = 2(ab+ac+bc)</text></svg>',
         card: "<h3>Körperberechnung Teil 1</h3><p><b>Volumen:</b> Würfel V = a³, Quader V = a·b·c. <b>Oberfläche:</b> Würfel O = 6·a², Quader O = 2·(ab+ac+bc).</p>",
         question: {
           q: "Würfel mit Kantenlänge a = 3 cm. Volumen V = ?",
@@ -547,7 +547,7 @@ const TOPICS = [
     sections: [
       {
         id: "zahlenfolge", title: "Zahlenfolgen (arithmetisch & geometrisch)",
-        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="18" text-anchor="middle" fill="#075985" font-family="monospace">2, 5, 8, 11, …</text><text x="110" y="58" font-size="11" text-anchor="middle" fill="#64748b">gleichbleibende Differenz? gleichbleibender Faktor?</text></svg>',
+        svg: '<svg viewBox="0 0 220 70"><text x="110" y="30" font-size="18" text-anchor="middle" fill="#075985" font-family="monospace">2, 5, 8, 11, …</text><text x="110" y="58" font-size="11" text-anchor="middle" fill="#64748b">Differenz oder Faktor?</text></svg>',
         card: "<h3>Folge erkennen</h3><p><b>Arithmetisch:</b> immer + dieselbe Zahl (Differenz d). <b>Geometrisch:</b> immer × derselbe Faktor (q).</p>",
         question: {
           q: "2, 5, 8, 11, … – wie lautet die nächste Zahl?",

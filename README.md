@@ -77,6 +77,7 @@ Settings → Pages → Source: „Deploy from a branch" → `main` / `/ (root)`.
 
 | Version | Änderung |
 |---|---|
+| v1.0.1 | **Format-Tags fix** (`<b>2/3</b>` in der Bruchrechnung rendert korrekt fett, Allowlist-Sanitizer) + **SVG-Clipping fix**: `overflow: visible` + breite Caption-Texte gekürzt – Text wird nicht mehr abgeschnitten |
 | v1.0.0 | Erstveröffentlichung: 18 Themen (Teil 1 ohne TR: 10, Teil 2 mit TR + E-Kurs/RS: 8), je 4 Aufgaben mit 3 Hilfestufen, Fehlversuch-Mechanik (max. 2 Versuche), Sterne, Suche, Hash-Routing, Offline, CSP, KI-Haftungshinweis |
 
 ## Lizenz
